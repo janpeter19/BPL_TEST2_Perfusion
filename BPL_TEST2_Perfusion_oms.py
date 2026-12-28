@@ -6,7 +6,7 @@
 # 2026-09-28 - Change indentaiton from 3 spaces to 4
 # 2026-11-04 - Adjusted for OMSimulator
 # 2026-12-11 - Change to time_discrete_states
-# 2026-12-28 - Make cstrProdMax work by relying on "builtins" in the Jupyter notebook
+# 2026-12-28 - Make cstrProdMax work by relying on "builtins" in the Jupyter notebook, adjusted keyVariables
 #------------------------------------------------------------------------------------------------------------------
 
 #--------------------------------------------------------------------------------------------------
@@ -162,7 +162,9 @@ parLocation['pump2_F4'] = 'schemePump2.table[5,2]'
 
 # Extended list of parameters and variables only for describe and not change
 keyVariables = []
-parLocation['mu'] = 'bioreactor.culture.mu'; keyVariables.append(parLocation['mu'])
+parLocation['mu'] = 'bioreactor.culture.mu'; 
+keyVariables.append(parLocation['mu'])
+keyVariables.append(parLocation["S_in"])
 
 keyVariables.append('filter.inlet.c[1]')
 keyVariables.append('filter.inlet.F')
@@ -172,8 +174,8 @@ keyVariables.append('filter.retentate.F')
 keyVariables.append('harvesttank.inlet.c[1]')
 keyVariables.append('harvesttank.inlet.F')
 
-parLocation['feedtank.V'] = 'feedtank.V'; keyVariables.append(parLocation['feedtank.V'])
-parLocation['feedtank.c_in[2]'] = 'feedtank.c_in[2]'; keyVariables.append(parLocation['feedtank.c_in[2]'])
+parLocation['feedtank.V'] = 'feedtank.V'; 
+keyVariables.append(parLocation['feedtank.V'])
 
 # Parameter value check 
 parCheck = []
