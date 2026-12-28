@@ -6,6 +6,7 @@
 # 2026-09-28 - Change indentaiton from 3 spaces to 4
 # 2026-11-04 - Adjusted for OMSimulator
 # 2026-12-11 - Change to time_discrete_states
+# 2026-12-28 - Make cstrProdMax work by relying on "builtins" in the Jupyter notebook
 #------------------------------------------------------------------------------------------------------------------
 
 #--------------------------------------------------------------------------------------------------
@@ -38,10 +39,8 @@ elif platform.system() == 'Linux':
         print('Linux - run FMU pre-compiled OpenModelica') 
         if flag_type in ['CS','cs']:         
             fmu_model ='BPL_TEST2_Perfusion_linux_om_cs.fmu'    
-#            model_description = read_model_description(fmu_model)  
         if flag_type in ['ME','me']:
             fmu_model ='BPL_TEST2_Perfusion_linux_om_me.fmu'    
-#            model_description = read_model_description(fmu_model)  
     else:
         print('There is no FMU for this platform')
 
