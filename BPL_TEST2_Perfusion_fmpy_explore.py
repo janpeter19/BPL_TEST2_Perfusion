@@ -73,7 +73,7 @@ def newplot(title="Perfusion cultivation", plotType="TimeSeries"):
         diagrams.append(
             "ax[2].plot(t,sim_res['harvesttank.inlet.F']*sim_res['harvesttank.inlet.c[1]'],color='b',linestyle=linetype)"
         )
-        diagrams.append("ax[2].plot([0, simulationTime], [cstrProdMax(model), cstrProdMax(model)], color='r',linestyle=linetype)")
+        diagrams.append("ax[2].plot([0, simulationTime], [cstrProdMax(), cstrProdMax()], color='r',linestyle=linetype)")
         diagrams.append("ax[2].legend(['FX', 'cstr FX_max'])")
         diagrams.append(
             "ax[3].plot(t,sim_res['bioreactor.culture.q[1]'],color='r',linestyle=linetype)"
